@@ -1,13 +1,15 @@
 /*vector is a dynamic array provided by the Standard Templet Library, it does not have a defenite size and provides a lot of inbuilt functios
-to perform operations such as inster, remove, retrive, sort etc*/
+to perform operations such as inster, remove, retrive, sort etc. To use it we must include a header file #include <vector>*/
 
+/*String is a object that represents a sequence of charecters, to use it we must include a header file #include <string>*/
 
 #include <vector>
 #include <iostream>
 #include <algorithm>
+#include <string>
 using namespace std;
 
-int main(){
+int vectorFunctiom(){
     vector<int> number = {10,20,30}; //creating a vector
 
     cout<<number[1]<<endl; //retriving a particular value from the vector
@@ -59,4 +61,22 @@ int main(){
     for(int i=0; i<number.size(); i++){
         cout<<number[i]<<endl;
     }
+    return 0;
+}
+
+int stringFunction(){
+    //Initializing a string
+    string greeting = "Hello";
+    string name("Niqqa");
+
+    //concatination using '+'
+    cout<<"\n"<<greeting + "," + name + "!"<<endl;
+
+    return 0;
+}
+
+int main(){
+    vectorFunctiom();
+    stringFunction();
+    return 0;
 }
