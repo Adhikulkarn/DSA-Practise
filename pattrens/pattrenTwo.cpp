@@ -1,3 +1,11 @@
+/*print the following pattren: 
+*
+**
+***
+****
+*****
+*/
+
 #include <iostream>
 using namespace std;
 
